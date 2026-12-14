@@ -16,4 +16,4 @@ jobs:
           key: ${{ secrets.BEGET_SSH_KEY }}
           port: ${{ secrets.BEGET_PORT }}
           script: |
-            cd vsvetlwy.beget.tech/public_html && git pull
+            cd lesovoy-video.online/public_html && git pull
